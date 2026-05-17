@@ -151,6 +151,32 @@ Geocoding uses the free [OpenStreetMap Nominatim API](https://nominatim.org/) â€
 
 ---
 
+## REST API
+
+A companion Node.js/Express API is included in the [`api/`](api/) directory. It serves the same CSV dataset over HTTP so external tools, mobile apps, or other dashboards can plug into the data.
+
+```bash
+cd api && npm install && npm run dev
+# â†’ http://localhost:3001
+```
+
+**Endpoints:**
+
+| Method | Path | Description |
+|--------|------|-------------|
+| GET | `/api/v1/health` | Service status |
+| GET | `/api/v1/facilities` | List facilities (filter, sort, paginate) |
+| GET | `/api/v1/facilities/:id` | Single facility by record_id |
+| GET | `/api/v1/facilities/nearest?lat=&lng=` | Nearest facility to a coordinate |
+| POST | `/api/v1/facilities/zone` | Facilities inside a GeoJSON polygon |
+| GET | `/api/v1/summary` | Aggregate stats |
+| GET | `/api/v1/lgas` | Per-LGA breakdown |
+| GET | `/api/v1/bands` | Per-band breakdown |
+
+See the full [API README](api/README.md) for request/response examples, deployment guides (Railway, Render, Fly.io, Docker), and how to connect the dashboard to it.
+
+---
+
 ## Contributing
 
 Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
