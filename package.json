@@ -3,13 +3,13 @@
   "version": "1.0.0",
   "description": "Open-source fuel spend intelligence dashboard for mapping generator dependence across facilities and communities.",
   "license": "MIT",
-  "homepage": "https://github.com/solarcorp-tech/circool-fsi-dashboard#readme",
+  "homepage": "https://github.com/sunsmith/circool-child-air-pollution-exposure-index#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/solarcorp-tech/circool-fsi-dashboard.git"
+    "url": "https://github.com/sunsmith/circool-child-air-pollution-exposure-index.git"
   },
   "bugs": {
-    "url": "https://github.com/solarcorp-tech/circool-fsi-dashboard/issues"
+    "url": "https://github.com/sunsmith/circool-child-air-pollution-exposure-index/issues"
   },
   "keywords": [
     "fuel-spend",

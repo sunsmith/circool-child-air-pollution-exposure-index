@@ -24,8 +24,8 @@ Originally developed for Lagos, Nigeria by [Solarcorp Technologies / Circool](ht
 
 > Deploy your own in one click:
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/solarcorp-tech/circool-fsi-dashboard)
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/solarcorp-tech/circool-fsi-dashboard)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/sunsmith/circool-child-air-pollution-exposure-index)
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/sunsmith/circool-child-air-pollution-exposure-index)
 
 ---
 
@@ -38,7 +38,7 @@ Originally developed for Lagos, Nigeria by [Solarcorp Technologies / Circool](ht
 ### Install & run
 
 ```bash
-git clone https://github.com/solarcorp-tech/circool-fsi-dashboard.git
+git clone https://github.com/sunsmith/circool-child-air-pollution-exposure-index.git
 cd circool-fsi-dashboard
 npm install
 npm run dev
